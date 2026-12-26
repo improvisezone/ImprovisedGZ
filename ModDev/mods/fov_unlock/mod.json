@@ -1,0 +1,9 @@
+{
+  "name": "fov_unlock",
+  "title": "FOV Unlock (Example)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in example feature: raises the game FOV above the normal 80 degree limit. Tick this mod in the F8 mod menu, then set the FOV slider (60-140 degrees) in the same menu. The loader DLL overrides the GameFOV setting at runtime; no game files are deployed. Single-player/offline use only.",
+  "builtin": "fov_unlock",
+  "created": "2026-12-22T12:00:00"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "god_mode",
+  "title": "God Mode (F6)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Loader plugin: press F6 to toggle god mode (the local player takes no damage). The On checkbox in the F8 mod menu toggles the same switch. No game files are deployed; the plugin DLL (bin/gzmod_god_mode.dll) sets the local player's invulnerability at runtime through the ImprovisedGZ Loader plugin API. Single-player/offline use only.",
+  "builtin": "god_mode",
+  "entry": "bin/gzmod_god_mode.dll",
+  "created": "2026-12-19T15:45:00"
+}

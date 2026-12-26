@@ -1,0 +1,9 @@
+{
+  "name": "ai_adventurers",
+  "title": "AI Adventurers",
+  "version": "1.1",
+  "author": "ImprovisedGZ",
+  "description": "Built-in in-game feature: ambient autonomous humans in the world. Up to 7 are active. All peers spawn 300-900 m from the player. 2 of them walk to the player area by meandering legs and then stay near it, 2 guard houses 300-800 m away, and the rest roam far away. Peers have no name or distance marker, roam and visit points of interest, scan robot activity up to 480 m, sneak crouched and slow toward unseen targets, react to heard targets and gunfire, take cover when under heavy fire, reposition after missed bursts, always strafe and circle the player while shooting, crouch behind cover between bursts, sprint in short bursts, use moving vantage points in fights, hunt the player aggressively, and are hostile to the player. F9 spawns one missing human now. No game files are deployed. Single-player/offline use only.",
+  "builtin": "ai_adventurers",
+  "created": "2026-12-19T18:30:00"
+}

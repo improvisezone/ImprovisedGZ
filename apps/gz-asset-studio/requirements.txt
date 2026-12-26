@@ -1,0 +1,18 @@
+# Build/run dependencies for ImprovisedGZ Studio (PyInstaller one-file exe).
+# Versions match the 1.0.0 release build (Python 3.12, PyInstaller 6.22.3).
+pyinstaller==6.22.3
+pyinstaller-hooks-contrib==2026.11
+pillow==13.0.0
+numpy==2.5.5
+numba==0.68.1
+llvmlite==0.50.0
+mmh3==5.3.2
+kaitaistruct==0.11
+pygltflib==1.16.5
+zstandard==0.26.0
+scipy==1.18.1
+matplotlib==3.11.2
+openpyxl==3.1.5
+xlsxwriter==3.3.7
+zugbruecke==0.2.1
+pywin32-ctypes==0.2.3

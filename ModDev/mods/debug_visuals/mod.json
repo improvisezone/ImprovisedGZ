@@ -1,0 +1,9 @@
+{
+  "name": "debug_visuals",
+  "title": "Debug Visuals (F11)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature: in-game debug overlay. Press F11 to turn it on or off. Shows machine markers with distance, health and cone state, vision cones and hearing rings from the game perception data, green/red line of sight to the player, and human AI peer markers. Options in the F8 menu (vision cones, hearing rings, line of sight, labels, human markers, max distance). The loader DLL draws the overlay at runtime; no game files are deployed. Steam build, single-player/offline use only.",
+  "builtin": "debug_visuals",
+  "created": "2026-12-24T12:30:00"
+}

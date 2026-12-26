@@ -1,0 +1,8252 @@
+{
+  "format": "Generation Zero GraphLib 0.31.0.5 node catalog",
+  "source_graphs": 157,
+  "classes": {
+    "ANIMGETCURRENTOFFSET": {
+      "hash": 1132005913,
+      "count": 5,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CURRENTOFFSET",
+          "hash": 4211971405,
+          "count": 8
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 5
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CURRENTOFFSET",
+          "hash": 4211971405,
+          "count": 8
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 6
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 5
+        }
+      ]
+    },
+    "ANIMGOTOOFFSET": {
+      "hash": 389214475,
+      "count": 6,
+      "values": [
+        {
+          "name": "INSTANT",
+          "name_hash": 444451479,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "DONE",
+          "hash": 3727734586,
+          "count": 8
+        },
+        {
+          "name": "TARGETOFFSET",
+          "hash": 3360875064,
+          "count": 6
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 9
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 6
+        },
+        {
+          "name": "TARGETOFFSET",
+          "hash": 3360875064,
+          "count": 6
+        },
+        {
+          "name": "CANCEL",
+          "hash": 950848425,
+          "count": 3
+        }
+      ]
+    },
+    "ANIMSETSTATE": {
+      "hash": 4180294805,
+      "count": 6,
+      "values": [
+        {
+          "name": "NEWSTATE",
+          "name_hash": 572648802,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 2,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 6
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 6
+        },
+        {
+          "name": "NEWSTATE",
+          "hash": 572648802,
+          "count": 5
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "SETSTATE",
+          "hash": 94609197,
+          "count": 17
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 6
+        },
+        {
+          "name": "NEWSTATE",
+          "hash": 572648802,
+          "count": 5
+        }
+      ]
+    },
+    "APPLYABANDONGAIN": {
+      "hash": 2129697505,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        }
+      ]
+    },
+    "APPLYCLAIMCOST": {
+      "hash": 2387655753,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        }
+      ]
+    },
+    "AREVEHICLESENABLED": {
+      "hash": 2693755064,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 4
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        }
+      ]
+    },
+    "ATTACHCOMPANIONCOMPONENT": {
+      "hash": 1814896296,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "EQUIPMENTNAME",
+          "hash": 3010041191,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "EQUIPMENTNAME",
+          "hash": 3010041191,
+          "count": 1
+        }
+      ]
+    },
+    "BLACKBOARDGET": {
+      "hash": 1874483394,
+      "count": 7,
+      "values": [
+        {
+          "name": "KEY",
+          "name_hash": 585339369,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 4,
+          "choices": [
+            "weapon_quality",
+            "player_is_projectile_owner",
+            "item_amount",
+            "projectile_charge"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "weapon_quality",
+            "data_stringhash_value": 2665311745,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "BLACKBOARD",
+          "hash": 79733659,
+          "count": 7
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 7
+        },
+        {
+          "name": "FAIL",
+          "hash": 3765297697,
+          "count": 6
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 6
+        },
+        {
+          "name": "KEY",
+          "hash": 585339369,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 8
+        },
+        {
+          "name": "BLACKBOARD",
+          "hash": 79733659,
+          "count": 7
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 7
+        },
+        {
+          "name": "KEY",
+          "hash": 585339369,
+          "count": 3
+        }
+      ]
+    },
+    "BLACKBOARDSET": {
+      "hash": 1608387227,
+      "count": 4,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "BLACKBOARD",
+          "hash": 79733659,
+          "count": 4
+        },
+        {
+          "name": "KEY",
+          "hash": 585339369,
+          "count": 4
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 3
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "BLACKBOARD",
+          "hash": 79733659,
+          "count": 4
+        },
+        {
+          "name": "KEY",
+          "hash": 585339369,
+          "count": 4
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 4
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 3
+        }
+      ]
+    },
+    "BRANCHAUTHORITY": {
+      "hash": 274769528,
+      "count": 14,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OWNER",
+          "hash": 2430437309,
+          "count": 14
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 11
+        },
+        {
+          "name": "REMOTE",
+          "hash": 207950512,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 17
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 11
+        }
+      ]
+    },
+    "BUILDINGISCONSTRUCTED": {
+      "hash": 4215180193,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 1
+        }
+      ]
+    },
+    "BUILDINGISHORDEMODESTARTED": {
+      "hash": 3224182981,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 1
+        },
+        {
+          "name": "DIFFICULTYLEVEL",
+          "hash": 1488321021,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 1
+        },
+        {
+          "name": "DIFFICULTYLEVEL",
+          "hash": 1488321021,
+          "count": 1
+        }
+      ]
+    },
+    "CANLOCALPLAYERENTERVEHICLE": {
+      "hash": 189262138,
+      "count": 8,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 12
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 10
+        },
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 8
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 8
+        },
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 8
+        }
+      ]
+    },
+    "CANUNLOCKANYSCHEMATICWITHCURRENCY": {
+      "hash": 3069936716,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 2
+        },
+        {
+          "name": "CURRENCY",
+          "hash": 2420111350,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CURRENCY",
+          "hash": 2420111350,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "CASTINTTOECONQUERINGACTION": {
+      "hash": 3332840886,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "FAILED",
+          "hash": 3667236669,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 2
+        }
+      ]
+    },
+    "CASTINTTOEEQUIPMENTSOURCE": {
+      "hash": 2852272882,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 1
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 1
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        }
+      ]
+    },
+    "CASTINTTOEFACTION": {
+      "hash": 1623854099,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 2
+        },
+        {
+          "name": "FAILED",
+          "hash": 3667236669,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 2
+        }
+      ]
+    },
+    "CHANGEWARTOKENSAMOUNT": {
+      "hash": 1426654770,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERCHECKANIMATIONMODIFIER": {
+      "hash": 1766059943,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "ANIMATIONMODIFIER",
+          "hash": 4236350615,
+          "count": 1
+        },
+        {
+          "name": "FAIL",
+          "hash": 3765297697,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "ANIMATIONMODIFIER",
+          "hash": 4236350615,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERCHECKSTANCE": {
+      "hash": 1175541807,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "STAND",
+          "hash": 2119175693,
+          "count": 1
+        },
+        {
+          "name": "CROUCH",
+          "hash": 4162239795,
+          "count": 1
+        },
+        {
+          "name": "PRONE",
+          "hash": 4183665158,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERGETBLACKBOARDFLOAT": {
+      "hash": 2853155548,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "NAMEID",
+          "hash": 1104110534,
+          "count": 1
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        },
+        {
+          "name": "FAIL",
+          "hash": 3765297697,
+          "count": 1
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "NAMEID",
+          "hash": 1104110534,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERGETBLACKBOARDINT": {
+      "hash": 984894964,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 6
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 3
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 3
+        },
+        {
+          "name": "NAMEID",
+          "hash": 1104110534,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 6
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 3
+        },
+        {
+          "name": "NAMEID",
+          "hash": 1104110534,
+          "count": 3
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "CHARACTERREMOVEBLACKBOARDENTRY": {
+      "hash": 3318393560,
+      "count": 1,
+      "values": [
+        {
+          "name": "NAMEID",
+          "name_hash": 1104110534,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 1,
+          "choices": [
+            "wants_to_craft"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "wants_to_craft",
+            "data_stringhash_value": 54531185,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERSETBLACKBOARDBOOL": {
+      "hash": 390335009,
+      "count": 5,
+      "values": [
+        {
+          "name": "NAMEID",
+          "name_hash": 1104110534,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 5,
+          "choices": [
+            "wants_to_bomb",
+            "wants_to_craft",
+            "is_hacked"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "wants_to_bomb",
+            "data_stringhash_value": 3856378703,
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 3,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "NETWORKSYNC",
+          "name_hash": 1730767276,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 2,
+          "choices": [
+            "NET_MSG_QUEUE"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "NET_MSG_QUEUE",
+            "data_stringhash_value": 2783884815,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 5
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 5
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 5
+        }
+      ]
+    },
+    "CHARACTERSETINVULNERABLE": {
+      "hash": 1444087256,
+      "count": 2,
+      "values": [
+        {
+          "name": "ENABLED",
+          "name_hash": 3230919399,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 2
+        }
+      ]
+    },
+    "CHARACTERSETOWNERASDAMAGEPARENT": {
+      "hash": 2301117822,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        }
+      ]
+    },
+    "CHARACTERSETREACTTOFORCEPULSE": {
+      "hash": 3172367601,
+      "count": 2,
+      "values": [
+        {
+          "name": "SHOULDREACT",
+          "name_hash": 2923380138,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "CHECKCPOWNERSHIP": {
+      "hash": 3447565989,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 2
+        },
+        {
+          "name": "CP",
+          "hash": 3759153787,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CP",
+          "hash": 3759153787,
+          "count": 2
+        }
+      ]
+    },
+    "CHECKTRIGGER": {
+      "hash": 2047551128,
+      "count": 16,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "INSIDE",
+          "hash": 849966679,
+          "count": 20
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 16
+        },
+        {
+          "name": "OUTSIDE",
+          "hash": 2435715360,
+          "count": 15
+        },
+        {
+          "name": "CHECKOBJECT",
+          "hash": 949081081,
+          "count": 3
+        },
+        {
+          "name": "INSIDEOBJECT",
+          "hash": 3247777699,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 19
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 16
+        },
+        {
+          "name": "CHECKOBJECT",
+          "hash": 949081081,
+          "count": 3
+        },
+        {
+          "name": "INSIDEOBJECT",
+          "hash": 3247777699,
+          "count": 1
+        }
+      ]
+    },
+    "CHECKTYRANTACTIVEINREGION": {
+      "hash": 942135998,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "REAPER",
+          "hash": 1644176111,
+          "count": 3
+        },
+        {
+          "name": "VULTURE",
+          "hash": 4144642338,
+          "count": 3
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        },
+        {
+          "name": "REAPER",
+          "hash": 1644176111,
+          "count": 3
+        },
+        {
+          "name": "VULTURE",
+          "hash": 4144642338,
+          "count": 3
+        }
+      ]
+    },
+    "CLEARCRAFTINGSCREENTARGET": {
+      "hash": 2782044298,
+      "count": 1,
+      "values": [],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "CONTROLPOINTCONQUER": {
+      "hash": 2049183255,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CENTER",
+          "hash": 4002101313,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 2
+        },
+        {
+          "name": "ACTION",
+          "hash": 2914377192,
+          "count": 2
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 2
+        },
+        {
+          "name": "ACTION",
+          "hash": 2914377192,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CENTER",
+          "hash": 4002101313,
+          "count": 2
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 2
+        }
+      ]
+    },
+    "CONTROLPOINTCONTAINSDAMAGEDBUILDING": {
+      "hash": 2033954409,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "CONTROLPOINTCONTAINSPOSITION": {
+      "hash": 2791303249,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        },
+        {
+          "name": "POSITION",
+          "hash": 1426637625,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "POSITION",
+          "hash": 1426637625,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "CONTROLPOINTISHORDEMODEAVAILABLE": {
+      "hash": 2114943782,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "CONTROLPOINTISHORDEMODESTARTED": {
+      "hash": 3787522819,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "CONTROLPOINTREPAIRALL": {
+      "hash": 2226574926,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "DEBUGLOG": {
+      "hash": 2998012722,
+      "count": 110,
+      "values": [
+        {
+          "name": "TEXT",
+          "name_hash": 1579717384,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 105,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Health Trigger: {x}",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "X",
+          "hash": 2858068265,
+          "count": 40
+        },
+        {
+          "name": "Y",
+          "hash": 1726648798,
+          "count": 14
+        },
+        {
+          "name": "TEXT",
+          "hash": 1579717384,
+          "count": 5
+        },
+        {
+          "name": "Z",
+          "hash": 4226354240,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 58
+        },
+        {
+          "name": "X",
+          "hash": 2858068265,
+          "count": 40
+        },
+        {
+          "name": "Y",
+          "hash": 1726648798,
+          "count": 14
+        },
+        {
+          "name": "TEXT",
+          "hash": 1579717384,
+          "count": 5
+        },
+        {
+          "name": "Z",
+          "hash": 4226354240,
+          "count": 4
+        }
+      ]
+    },
+    "DEBUGTEXT": {
+      "hash": 1752362537,
+      "count": 1,
+      "values": [
+        {
+          "name": "TEXT",
+          "name_hash": 1579717384,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Random Raid Selection Failed: Check if item count and raid seed id are correct",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "SIZE",
+          "name_hash": 3352234736,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "COLOR",
+          "name_hash": 1367790659,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "COLOR_RED"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "COLOR_RED",
+            "data_stringhash_value": 2479135385,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "SHOW",
+          "hash": 2466777027,
+          "count": 1
+        }
+      ]
+    },
+    "DOUBLEGATE": {
+      "hash": 2074510059,
+      "count": 6,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "BOTHOPENED",
+          "hash": 3830267596,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CLOSEA",
+          "hash": 4015013185,
+          "count": 16
+        },
+        {
+          "name": "CLOSEB",
+          "hash": 4192768270,
+          "count": 16
+        },
+        {
+          "name": "OPENA",
+          "hash": 3206610877,
+          "count": 6
+        },
+        {
+          "name": "OPENB",
+          "hash": 3099131907,
+          "count": 6
+        }
+      ]
+    },
+    "ENABLEOBJECT": {
+      "hash": 2626866245,
+      "count": 47,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 47
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 13
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "DISABLE",
+          "hash": 2269247908,
+          "count": 58
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 47
+        },
+        {
+          "name": "ENABLE",
+          "hash": 519827954,
+          "count": 31
+        }
+      ]
+    },
+    "EXIT": {
+      "hash": 1157456574,
+      "count": 5,
+      "values": [],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 6
+        }
+      ]
+    },
+    "EXPRESSION": {
+      "hash": 2728631385,
+      "count": 320,
+      "values": [
+        {
+          "name": "BYTECODE",
+          "name_hash": 1198657703,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 320,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "xt=",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPRESSION",
+          "name_hash": 2728631385,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 320,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "x==true",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "X",
+          "hash": 2858068265,
+          "count": 320
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 312
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 245
+        },
+        {
+          "name": "Y",
+          "hash": 1726648798,
+          "count": 123
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 106
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 31
+        },
+        {
+          "name": "Z",
+          "hash": 4226354240,
+          "count": 14
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 394
+        },
+        {
+          "name": "X",
+          "hash": 2858068265,
+          "count": 320
+        },
+        {
+          "name": "Y",
+          "hash": 1726648798,
+          "count": 123
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 31
+        },
+        {
+          "name": "Z",
+          "hash": 4226354240,
+          "count": 14
+        }
+      ]
+    },
+    "EXTERNALGRAPH": {
+      "hash": 3305184432,
+      "count": 26,
+      "values": [
+        {
+          "name": "GRAPH",
+          "name_hash": 2865207627,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 26,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "graphs/fnix_eye_control_rotate.graph",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "ROTATOR",
+          "name_hash": 1941122707,
+          "type": "GAMEOBJECT",
+          "type_hash": 502139768,
+          "count": 12,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "TARGET OFFSET",
+          "name_hash": 3055394853,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 12,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "[OUT] DAMAGE TYPE",
+          "name_hash": 3345916020,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "[OUT] DAMAGE",
+          "name_hash": 3074562637,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "[IN] OBJECT",
+          "name_hash": 2520916713,
+          "type": "GAMEOBJECT",
+          "type_hash": 502139768,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 2,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "WEAPON QUALITY",
+          "name_hash": 497942485,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "SWITCH ON INT",
+          "name_hash": 3942700801,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 25
+        },
+        {
+          "name": "ROTATOR",
+          "hash": 1941122707,
+          "count": 12
+        },
+        {
+          "name": "TARGET OFFSET",
+          "hash": 3055394853,
+          "count": 12
+        },
+        {
+          "name": "[IN] OBJECT",
+          "hash": 2520916713,
+          "count": 10
+        },
+        {
+          "name": "HIT",
+          "hash": 3754553926,
+          "count": 10
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "WEAPON QUALITY",
+          "hash": 497942485,
+          "count": 1
+        },
+        {
+          "name": "Q1",
+          "hash": 4092685150,
+          "count": 1
+        },
+        {
+          "name": "Q2",
+          "hash": 462067206,
+          "count": 1
+        },
+        {
+          "name": "Q3",
+          "hash": 728357204,
+          "count": 1
+        },
+        {
+          "name": "Q4",
+          "hash": 2022905145,
+          "count": 1
+        },
+        {
+          "name": "Q5",
+          "hash": 3895267505,
+          "count": 1
+        },
+        {
+          "name": "Q6",
+          "hash": 510977619,
+          "count": 1
+        },
+        {
+          "name": "SWITCH ON INT",
+          "hash": 3942700801,
+          "count": 1
+        },
+        {
+          "name": "CASE 01",
+          "hash": 2378289029,
+          "count": 1
+        },
+        {
+          "name": "CASE 02",
+          "hash": 129068244,
+          "count": 1
+        },
+        {
+          "name": "CASE 03",
+          "hash": 1525686726,
+          "count": 1
+        },
+        {
+          "name": "CASE 04",
+          "hash": 77337212,
+          "count": 1
+        },
+        {
+          "name": "CASE 05",
+          "hash": 386014026,
+          "count": 1
+        },
+        {
+          "name": "CASE 06",
+          "hash": 2293948341,
+          "count": 1
+        },
+        {
+          "name": "CASE 07",
+          "hash": 8650857,
+          "count": 1
+        },
+        {
+          "name": "CASE 08",
+          "hash": 1572046677,
+          "count": 1
+        },
+        {
+          "name": "CASE 09",
+          "hash": 655010629,
+          "count": 1
+        },
+        {
+          "name": "CASE 10",
+          "hash": 430313265,
+          "count": 1
+        },
+        {
+          "name": "CASE 11",
+          "hash": 3234005479,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CANCEL",
+          "hash": 950848425,
+          "count": 25
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 22
+        },
+        {
+          "name": "ROTATOR",
+          "hash": 1941122707,
+          "count": 12
+        },
+        {
+          "name": "TARGET OFFSET",
+          "hash": 3055394853,
+          "count": 12
+        },
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 10
+        },
+        {
+          "name": "[IN] OBJECT",
+          "hash": 2520916713,
+          "count": 10
+        },
+        {
+          "name": "INCREMENT",
+          "hash": 1535695964,
+          "count": 5
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "DECREMENT",
+          "hash": 1148783848,
+          "count": 1
+        },
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 1
+        },
+        {
+          "name": "WEAPON QUALITY",
+          "hash": 497942485,
+          "count": 1
+        },
+        {
+          "name": "SWITCH ON INT",
+          "hash": 3942700801,
+          "count": 1
+        },
+        {
+          "name": "SWITCH",
+          "hash": 631190807,
+          "count": 1
+        }
+      ]
+    },
+    "FLOATADD": {
+      "hash": 2435496563,
+      "count": 3,
+      "values": [
+        {
+          "name": "ADDEND0",
+          "name_hash": 673296065,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 4
+        },
+        {
+          "name": "ADDEND1",
+          "hash": 4126377482,
+          "count": 3
+        },
+        {
+          "name": "SUM",
+          "hash": 3410567483,
+          "count": 3
+        },
+        {
+          "name": "ADDEND0",
+          "hash": 673296065,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        },
+        {
+          "name": "ADDEND1",
+          "hash": 4126377482,
+          "count": 3
+        },
+        {
+          "name": "SUM",
+          "hash": 3410567483,
+          "count": 3
+        },
+        {
+          "name": "ADDEND0",
+          "hash": 673296065,
+          "count": 2
+        }
+      ]
+    },
+    "FLOATDIVIDE": {
+      "hash": 2704773645,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "DIVISOR",
+          "hash": 512973017,
+          "count": 2
+        },
+        {
+          "name": "QUOTIENT",
+          "hash": 1630639604,
+          "count": 2
+        },
+        {
+          "name": "DIVIDEND",
+          "hash": 4273821507,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "QUOTIENT",
+          "hash": 1630639604,
+          "count": 2
+        },
+        {
+          "name": "DIVISOR",
+          "hash": 512973017,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "DIVIDEND",
+          "hash": 4273821507,
+          "count": 2
+        }
+      ]
+    },
+    "FLOATSUBTRACT": {
+      "hash": 4196279881,
+      "count": 2,
+      "values": [
+        {
+          "name": "SUBTRAHEND",
+          "name_hash": 4058341308,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "MINUEND",
+          "hash": 2927077602,
+          "count": 2
+        },
+        {
+          "name": "DIFFERENCE",
+          "hash": 2375304745,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "SUBTRAHEND",
+          "hash": 4058341308,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "MINUEND",
+          "hash": 2927077602,
+          "count": 2
+        },
+        {
+          "name": "DIFFERENCE",
+          "hash": 2375304745,
+          "count": 2
+        },
+        {
+          "name": "SUBTRAHEND",
+          "hash": 4058341308,
+          "count": 1
+        }
+      ]
+    },
+    "FLOATTIMELERP": {
+      "hash": 3979082818,
+      "count": 5,
+      "values": [
+        {
+          "name": "TIME",
+          "name_hash": 3709823509,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 3,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.2000000476837158,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "FROM",
+          "hash": 2152601537,
+          "count": 5
+        },
+        {
+          "name": "TO",
+          "hash": 3364658721,
+          "count": 5
+        },
+        {
+          "name": "LERPING",
+          "hash": 2524036091,
+          "count": 5
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 5
+        },
+        {
+          "name": "DONE",
+          "hash": 3727734586,
+          "count": 4
+        },
+        {
+          "name": "TIME",
+          "hash": 3709823509,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 6
+        },
+        {
+          "name": "FROM",
+          "hash": 2152601537,
+          "count": 5
+        },
+        {
+          "name": "TO",
+          "hash": 3364658721,
+          "count": 5
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 5
+        },
+        {
+          "name": "UPDATE",
+          "hash": 819433641,
+          "count": 5
+        },
+        {
+          "name": "TIME",
+          "hash": 3709823509,
+          "count": 2
+        }
+      ]
+    },
+    "FLOW": {
+      "hash": 987892401,
+      "count": 148,
+      "values": [],
+      "output_pins": [],
+      "input_pins": []
+    },
+    "FUNCTIONCALL": {
+      "hash": 2618467069,
+      "count": 31,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 31,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "ammo_type",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VARIN1",
+          "hash": 2156159477,
+          "count": 30
+        },
+        {
+          "name": "VARIN0",
+          "hash": 2475031079,
+          "count": 30
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 28
+        },
+        {
+          "name": "OUT2",
+          "hash": 921794964,
+          "count": 24
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 31
+        },
+        {
+          "name": "VARIN0",
+          "hash": 2475031079,
+          "count": 30
+        },
+        {
+          "name": "VARIN1",
+          "hash": 2156159477,
+          "count": 30
+        }
+      ]
+    },
+    "FUNCTIONIN": {
+      "hash": 727740219,
+      "count": 6,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 6,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Conquer",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VAR0",
+          "hash": 1682787834,
+          "count": 7
+        },
+        {
+          "name": "VAR1",
+          "hash": 3883440604,
+          "count": 7
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VAR0",
+          "hash": 1682787834,
+          "count": 7
+        },
+        {
+          "name": "VAR1",
+          "hash": 3883440604,
+          "count": 7
+        }
+      ]
+    },
+    "FUNCTIONOUT": {
+      "hash": 1912035824,
+      "count": 6,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 6,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Conquer",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 33
+        },
+        {
+          "name": "IN2",
+          "hash": 3778314132,
+          "count": 2
+        }
+      ]
+    },
+    "GATE": {
+      "hash": 3945460316,
+      "count": 163,
+      "values": [
+        {
+          "name": "GATESTATE",
+          "name_hash": 190634432,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 33,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OPENED",
+          "hash": 1554008136,
+          "count": 222
+        },
+        {
+          "name": "GATESTATE",
+          "hash": 190634432,
+          "count": 120
+        },
+        {
+          "name": "CLOSED",
+          "hash": 1461718550,
+          "count": 86
+        },
+        {
+          "name": "ISOPENED",
+          "hash": 3019465974,
+          "count": 8
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHECK",
+          "hash": 2200519442,
+          "count": 236
+        },
+        {
+          "name": "GATESTATE",
+          "hash": 190634432,
+          "count": 120
+        },
+        {
+          "name": "CLOSE",
+          "hash": 3098440619,
+          "count": 70
+        },
+        {
+          "name": "OPEN",
+          "hash": 3830042722,
+          "count": 61
+        },
+        {
+          "name": "ISOPENED",
+          "hash": 3019465974,
+          "count": 8
+        }
+      ]
+    },
+    "GETAMMOTYPEOFCURRENTWEAPON": {
+      "hash": 3415478175,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "AMMOTYPE",
+          "hash": 647505069,
+          "count": 1
+        },
+        {
+          "name": "FAILED",
+          "hash": 3667236669,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "AMMOTYPE",
+          "hash": 647505069,
+          "count": 1
+        }
+      ]
+    },
+    "GETASSAULTMODEDIFFICULTY": {
+      "hash": 610217488,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 3
+        },
+        {
+          "name": "SUCCEEDED",
+          "hash": 4043096578,
+          "count": 3
+        },
+        {
+          "name": "DIFFICULTY",
+          "hash": 1485188162,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "DIFFICULTY",
+          "hash": 1485188162,
+          "count": 3
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 3
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        }
+      ]
+    },
+    "GETAVAILABLEBUDGETPOOLSPACE": {
+      "hash": 1749618132,
+      "count": 4,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "POOLBUDGET",
+          "hash": 289858282,
+          "count": 4
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 4
+        },
+        {
+          "name": "HASH",
+          "hash": 1452502099,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 6
+        },
+        {
+          "name": "POOLBUDGET",
+          "hash": 289858282,
+          "count": 4
+        },
+        {
+          "name": "HASH",
+          "hash": 1452502099,
+          "count": 4
+        }
+      ]
+    },
+    "GETCOMPANIONARMORHEALTH": {
+      "hash": 551075622,
+      "count": 5,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 15
+        },
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 5
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 5
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 8
+        },
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 5
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 5
+        }
+      ]
+    },
+    "GETCOMPANIONCOMPONENTNAME": {
+      "hash": 22868218,
+      "count": 1,
+      "values": [
+        {
+          "name": "TYPE",
+          "name_hash": 304943464,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "ECCT_ARMOR"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "ECCT_ARMOR",
+            "data_stringhash_value": 3901892563,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "COMPANION",
+          "hash": 39054124,
+          "count": 1
+        },
+        {
+          "name": "EQUIPMENTNAME",
+          "hash": 3010041191,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "COMPANION",
+          "hash": 39054124,
+          "count": 1
+        },
+        {
+          "name": "EQUIPMENTNAME",
+          "hash": 3010041191,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "GETCONTROLPOINT": {
+      "hash": 3097357267,
+      "count": 6,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 8
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 7
+        },
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 10
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 8
+        },
+        {
+          "name": "BUILDING",
+          "hash": 1512423373,
+          "count": 6
+        }
+      ]
+    },
+    "GETCONTROLPOINTCENTER": {
+      "hash": 3429037406,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "CENTER",
+          "hash": 4002101313,
+          "count": 2
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CENTER",
+          "hash": 4002101313,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 2
+        }
+      ]
+    },
+    "GETCONTROLPOINTEFACTION": {
+      "hash": 732792820,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 3
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 3
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 3
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTSPAWNED",
+          "hash": 1149459678,
+          "count": 1
+        }
+      ]
+    },
+    "GETCURRENTCHARACTERLEVEL": {
+      "hash": 1964373879,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "LEVEL",
+          "hash": 3305457875,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "LEVEL",
+          "hash": 3305457875,
+          "count": 1
+        }
+      ]
+    },
+    "GETDISTANCE": {
+      "hash": 2692236162,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "POS1",
+          "hash": 2406863565,
+          "count": 1
+        },
+        {
+          "name": "POS2",
+          "hash": 3766659264,
+          "count": 1
+        },
+        {
+          "name": "DISTANCE",
+          "hash": 3353371736,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "POS1",
+          "hash": 2406863565,
+          "count": 1
+        },
+        {
+          "name": "POS2",
+          "hash": 3766659264,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "DISTANCE",
+          "hash": 3353371736,
+          "count": 1
+        }
+      ]
+    },
+    "GETFACTION": {
+      "hash": 3082501651,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "FACTION",
+          "hash": 1162688015,
+          "count": 1
+        }
+      ]
+    },
+    "GETFLOATPROPERTY": {
+      "hash": 1138204047,
+      "count": 2,
+      "values": [
+        {
+          "name": "PROPERTY",
+          "name_hash": 1618714262,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 2,
+          "choices": [
+            "multiplier"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "multiplier",
+            "data_stringhash_value": 1373823198,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 3
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 2
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        }
+      ]
+    },
+    "GETHEALTH": {
+      "hash": 1558016491,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "GETHOLDITEMNAMEHASH": {
+      "hash": 2879216600,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "PLAYER",
+          "hash": 1033872029,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 1
+        },
+        {
+          "name": "PLAYER",
+          "hash": 1033872029,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "GETITEMNAMENOQUALITY": {
+      "hash": 1827562646,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "ITEMNAMENOQUALITY",
+          "hash": 577030241,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "ITEMNAMENOQUALITY",
+          "hash": 577030241,
+          "count": 2
+        }
+      ]
+    },
+    "GETITEMQUALITY": {
+      "hash": 1793867366,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "QUALITY",
+          "hash": 2080361359,
+          "count": 4
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "QUALITY",
+          "hash": 2080361359,
+          "count": 4
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "GETLOCALPLAYER": {
+      "hash": 395896639,
+      "count": 13,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 14
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 13
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHARACTER",
+          "hash": 1724943529,
+          "count": 14
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 14
+        }
+      ]
+    },
+    "GETLOCALPLAYERITEMAMOUNT": {
+      "hash": 1489016304,
+      "count": 11,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 11
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 11
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 11
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 15
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 11
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 11
+        }
+      ]
+    },
+    "GETMISSIONSTATUS": {
+      "hash": 2432924913,
+      "count": 47,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 47
+        },
+        {
+          "name": "COMPLETED",
+          "hash": 1019893123,
+          "count": 46
+        },
+        {
+          "name": "ACTIVE",
+          "hash": 1656990135,
+          "count": 43
+        },
+        {
+          "name": "INACTIVE",
+          "hash": 3894881231,
+          "count": 17
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 52
+        },
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 47
+        }
+      ]
+    },
+    "GETMISSIONVARIABLE": {
+      "hash": 2028303221,
+      "count": 6,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 6
+        },
+        {
+          "name": "VARIABLE",
+          "hash": 77003988,
+          "count": 6
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 5
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 12
+        },
+        {
+          "name": "VARIABLE",
+          "hash": 77003988,
+          "count": 6
+        },
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 6
+        }
+      ]
+    },
+    "GETMOTORBIKEFUELLEVEL": {
+      "hash": 1311694274,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "FUELLEVEL",
+          "hash": 421236074,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "FUELLEVEL",
+          "hash": 421236074,
+          "count": 2
+        }
+      ]
+    },
+    "GETNETCOMPONENTID": {
+      "hash": 2827906487,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "NETCOMPONENTID",
+          "hash": 1832928540,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "NETCOMPONENTID",
+          "hash": 1832928540,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "GETNETWORKBOOLSTATE": {
+      "hash": 3595713047,
+      "count": 8,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "STATEOBJECT",
+          "hash": 744902770,
+          "count": 8
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 8
+        },
+        {
+          "name": "STATE",
+          "hash": 1915593856,
+          "count": 8
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 13
+        },
+        {
+          "name": "STATE",
+          "hash": 1915593856,
+          "count": 8
+        },
+        {
+          "name": "STATEOBJECT",
+          "hash": 744902770,
+          "count": 8
+        }
+      ]
+    },
+    "GETPLAYEREFACTION": {
+      "hash": 3287520598,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 1
+        }
+      ]
+    },
+    "GETSPLINEPOINTTRANSFORM": {
+      "hash": 2803230738,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "SPLINE",
+          "hash": 4167942718,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTINDEX",
+          "hash": 3287613156,
+          "count": 1
+        },
+        {
+          "name": "BACKWARDS",
+          "hash": 1328825475,
+          "count": 1
+        },
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 1
+        },
+        {
+          "name": "SPLINE",
+          "hash": 4167942718,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINTINDEX",
+          "hash": 3287613156,
+          "count": 1
+        },
+        {
+          "name": "BACKWARDS",
+          "hash": 1328825475,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "GETSTRATEGICWARNETWORKPERMISSIONS": {
+      "hash": 3595555245,
+      "count": 2,
+      "values": [
+        {
+          "name": "OUTONCHANGES",
+          "name_hash": 1130632557,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "REPAIR",
+          "hash": 1815112834,
+          "count": 1
+        },
+        {
+          "name": "BRINGINVENTORY",
+          "hash": 1120651794,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "REPAIR",
+          "hash": 1815112834,
+          "count": 1
+        },
+        {
+          "name": "BRINGINVENTORY",
+          "hash": 1120651794,
+          "count": 1
+        }
+      ]
+    },
+    "GETUNITHEALTH": {
+      "hash": 937830302,
+      "count": 11,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 11
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 11
+        },
+        {
+          "name": "UNITHEALTH",
+          "hash": 2700420460,
+          "count": 11
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 11
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 11
+        },
+        {
+          "name": "UNITHEALTH",
+          "hash": 2700420460,
+          "count": 11
+        }
+      ]
+    },
+    "GIVECURRENCY": {
+      "hash": 3653704377,
+      "count": 2,
+      "values": [
+        {
+          "name": "REASON",
+          "name_hash": 1930096138,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "LOOT"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "LOOT",
+            "data_stringhash_value": 2342387769,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "CURRENCY",
+          "hash": 2420111350,
+          "count": 2
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CURRENCY",
+          "hash": 2420111350,
+          "count": 2
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 2
+        }
+      ]
+    },
+    "GIVELOCALPLAYERITEM": {
+      "hash": 1087018050,
+      "count": 16,
+      "values": [
+        {
+          "name": "NOTIFYUI",
+          "name_hash": 1514604416,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 8,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "SOURCE",
+          "name_hash": 2945734349,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 6,
+          "choices": [
+            "EQUIPMENT_SOURCE_PLACED_ITEM",
+            "EQUIPMENT_SOURCE_MACHINE_LOOTCRATE"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "EQUIPMENT_SOURCE_PLACED_ITEM",
+            "data_stringhash_value": 2194371798,
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "AMOUNT",
+          "name_hash": 3997741363,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 5,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "AMOUNT2",
+          "name_hash": 1645929673,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "AMOUNT3",
+          "name_hash": 1021725651,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 16
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 12
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 12
+        },
+        {
+          "name": "ITEMNAME2",
+          "hash": 2885573284,
+          "count": 10
+        },
+        {
+          "name": "ITEMNAME3",
+          "hash": 1913316369,
+          "count": 10
+        },
+        {
+          "name": "AMOUNT2",
+          "hash": 1645929673,
+          "count": 8
+        },
+        {
+          "name": "AMOUNT3",
+          "hash": 1021725651,
+          "count": 8
+        },
+        {
+          "name": "NOTIFYUI",
+          "hash": 1514604416,
+          "count": 7
+        },
+        {
+          "name": "SOURCE",
+          "hash": 2945734349,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 16
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 16
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 12
+        },
+        {
+          "name": "ITEMNAME2",
+          "hash": 2885573284,
+          "count": 10
+        },
+        {
+          "name": "ITEMNAME3",
+          "hash": 1913316369,
+          "count": 10
+        },
+        {
+          "name": "AMOUNT2",
+          "hash": 1645929673,
+          "count": 8
+        },
+        {
+          "name": "AMOUNT3",
+          "hash": 1021725651,
+          "count": 8
+        },
+        {
+          "name": "NOTIFYUI",
+          "hash": 1514604416,
+          "count": 7
+        },
+        {
+          "name": "SOURCE",
+          "hash": 2945734349,
+          "count": 1
+        }
+      ]
+    },
+    "GIVESTORAGEITEM": {
+      "hash": 1311252342,
+      "count": 1,
+      "values": [
+        {
+          "name": "STORAGE",
+          "name_hash": 988768053,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "EQUIPMENT_LOCATION_COMPANION_INVENTORY"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "EQUIPMENT_LOCATION_COMPANION_INVENTORY",
+            "data_stringhash_value": 3756800560,
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "AMOUNT1",
+          "name_hash": 4279479951,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 5,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ITEMNAME1",
+          "hash": 626061218,
+          "count": 1
+        },
+        {
+          "name": "AMOUNT1",
+          "hash": 4279479951,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "AMOUNT1",
+          "hash": 4279479951,
+          "count": 1
+        },
+        {
+          "name": "ITEMNAME1",
+          "hash": 626061218,
+          "count": 1
+        }
+      ]
+    },
+    "HASAPEXSOCIALLOOTMODIFIERIDENTIFIER": {
+      "hash": 756094270,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "IDENTIFIER",
+          "hash": 3764797759,
+          "count": 2
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 2
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        },
+        {
+          "name": "IDENTIFIER",
+          "hash": 3764797759,
+          "count": 2
+        }
+      ]
+    },
+    "HASCONTENTKEY": {
+      "hash": 1889603115,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "CONTENTKEY",
+          "hash": 882172750,
+          "count": 2
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "CONTENTKEY",
+          "hash": 882172750,
+          "count": 2
+        }
+      ]
+    },
+    "HEALLOCALPLAYER": {
+      "hash": 1156379135,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        }
+      ]
+    },
+    "INPIN": {
+      "hash": 2960460636,
+      "count": 8,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 8,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Cancel",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 8
+        }
+      ],
+      "input_pins": []
+    },
+    "INTADD": {
+      "hash": 1124070809,
+      "count": 1,
+      "values": [
+        {
+          "name": "ADDEND0",
+          "name_hash": 673296065,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ADDEND1",
+          "hash": 4126377482,
+          "count": 1
+        },
+        {
+          "name": "SUM",
+          "hash": 3410567483,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ADDEND1",
+          "hash": 4126377482,
+          "count": 1
+        },
+        {
+          "name": "SUM",
+          "hash": 3410567483,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "ISCOLLECTED": {
+      "hash": 2053082563,
+      "count": 5,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "COLLECTABLE",
+          "hash": 3477344209,
+          "count": 5
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 5
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 5
+        },
+        {
+          "name": "ISCOLLECTED",
+          "hash": 2053082563,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 9
+        },
+        {
+          "name": "COLLECTABLE",
+          "hash": 3477344209,
+          "count": 5
+        },
+        {
+          "name": "ISCOLLECTED",
+          "hash": 2053082563,
+          "count": 3
+        }
+      ]
+    },
+    "ISHOST": {
+      "hash": 1516577803,
+      "count": 6,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 5
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 11
+        }
+      ]
+    },
+    "ISLOCALPLAYERSCOMPANION": {
+      "hash": 2512760048,
+      "count": 4,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 5
+        },
+        {
+          "name": "COMPANION",
+          "hash": 39054124,
+          "count": 4
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 4
+        },
+        {
+          "name": "COMPANION",
+          "hash": 39054124,
+          "count": 4
+        }
+      ]
+    },
+    "ISLOOTCRATEEMPTY": {
+      "hash": 2040076131,
+      "count": 7,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 8
+        },
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 7
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 7
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 7
+        },
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 7
+        }
+      ]
+    },
+    "ISLOOTCRATEENABLED": {
+      "hash": 1512164671,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ENABLED",
+          "hash": 3230919399,
+          "count": 2
+        },
+        {
+          "name": "DISABLED",
+          "hash": 106318898,
+          "count": 2
+        },
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 2
+        }
+      ]
+    },
+    "ISLOOTCRATEINITIALIZED": {
+      "hash": 3283814478,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 3
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 3
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 3
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        }
+      ]
+    },
+    "ISNETWORKBOOLDEFAULT": {
+      "hash": 3119607551,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "STATEOBJECT",
+          "hash": 744902770,
+          "count": 3
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 3
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        },
+        {
+          "name": "STATEOBJECT",
+          "hash": 744902770,
+          "count": 3
+        }
+      ]
+    },
+    "ISPLAYERDOINGEMOTE": {
+      "hash": 471829655,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "ITEMCONTAINSTAG": {
+      "hash": 3441249326,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEM",
+          "hash": 792297769,
+          "count": 1
+        },
+        {
+          "name": "TAG",
+          "hash": 1760334013,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "TAG",
+          "hash": 1760334013,
+          "count": 1
+        },
+        {
+          "name": "ITEM",
+          "hash": 792297769,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "LOCALPLAYERHASITEM": {
+      "hash": 2152622050,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 3
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 3
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 3
+        }
+      ]
+    },
+    "LOCALPLAYERHASITEMATTACHED": {
+      "hash": 1846857151,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "LOCALPLAYERINVENTORYCANFIT": {
+      "hash": 781403078,
+      "count": 12,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 27
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 12
+        },
+        {
+          "name": "ITEMAMOUNT",
+          "hash": 2306691218,
+          "count": 12
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 12
+        },
+        {
+          "name": "ITEMNAME2",
+          "hash": 2885573284,
+          "count": 8
+        },
+        {
+          "name": "ITEMAMOUNT2",
+          "hash": 1009374850,
+          "count": 8
+        },
+        {
+          "name": "ITEMNAME3",
+          "hash": 1913316369,
+          "count": 8
+        },
+        {
+          "name": "ITEMAMOUNT3",
+          "hash": 2328451721,
+          "count": 8
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "CHECK",
+          "hash": 2200519442,
+          "count": 18
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 12
+        },
+        {
+          "name": "ITEMAMOUNT",
+          "hash": 2306691218,
+          "count": 12
+        },
+        {
+          "name": "ITEMAMOUNT3",
+          "hash": 2328451721,
+          "count": 8
+        },
+        {
+          "name": "ITEMNAME2",
+          "hash": 2885573284,
+          "count": 8
+        },
+        {
+          "name": "ITEMNAME3",
+          "hash": 1913316369,
+          "count": 8
+        },
+        {
+          "name": "ITEMAMOUNT2",
+          "hash": 1009374850,
+          "count": 8
+        }
+      ]
+    },
+    "LOCALPLAYERINVENTORYCONTAINSTAG": {
+      "hash": 3243485145,
+      "count": 9,
+      "values": [
+        {
+          "name": "TAG",
+          "name_hash": 1760334013,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 5,
+          "choices": [
+            "ammo",
+            "equipment",
+            "explosive",
+            "attachment",
+            "weapon"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "ammo",
+            "data_stringhash_value": 524233472,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 14
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 8
+        },
+        {
+          "name": "TAG",
+          "hash": 1760334013,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 9
+        },
+        {
+          "name": "TAG",
+          "hash": 1760334013,
+          "count": 4
+        }
+      ]
+    },
+    "NETWORKMESSAGEBROADCAST": {
+      "hash": 517454234,
+      "count": 26,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 26,
+          "choices": [
+            "refuel_start",
+            "refuel_stop",
+            "repair_start",
+            "repair_stop",
+            "refuel_update",
+            "repair_update",
+            "do_scan",
+            "armor_kit_reject",
+            "armor_kit_accept",
+            "net_arrow_taken",
+            "net_object_taken",
+            "net_resource_taken",
+            "collect",
+            "refuel_done",
+            "repair_done",
+            "armor_kit_accepted",
+            "armor_kit_rejected",
+            "lights_off",
+            "lights_on"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "refuel_start",
+            "data_stringhash_value": 2533059327,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 34
+        }
+      ]
+    },
+    "NETWORKMESSAGEOWNER": {
+      "hash": 4033044424,
+      "count": 2,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 2,
+          "choices": [
+            "net_request_scan"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "net_request_scan",
+            "data_stringhash_value": 3343816702,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "OBJECTGETPOS": {
+      "hash": 1625178342,
+      "count": 4,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 4
+        },
+        {
+          "name": "VALID",
+          "hash": 3385452624,
+          "count": 4
+        },
+        {
+          "name": "POS",
+          "hash": 3471960877,
+          "count": 3
+        },
+        {
+          "name": "INVALID",
+          "hash": 1294553947,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 4
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 4
+        },
+        {
+          "name": "POS",
+          "hash": 3471960877,
+          "count": 3
+        }
+      ]
+    },
+    "OBJECTGETTRANSFORM": {
+      "hash": 476124965,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 1
+        },
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 1
+        },
+        {
+          "name": "VALID",
+          "hash": 3385452624,
+          "count": 1
+        },
+        {
+          "name": "INVALID",
+          "hash": 1294553947,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 1
+        },
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 1
+        }
+      ]
+    },
+    "OBJECTISINVULNERABLE": {
+      "hash": 3199106329,
+      "count": 3,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 3
+        },
+        {
+          "name": "DAMAGEFLAGINDEX",
+          "hash": 2487090245,
+          "count": 3
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 2
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "DAMAGEFLAGINDEX",
+          "hash": 2487090245,
+          "count": 3
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 3
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 3
+        }
+      ]
+    },
+    "OBJECTMODIFYDYNAMICLIGHT": {
+      "hash": 177973928,
+      "count": 54,
+      "values": [
+        {
+          "name": "RADIUS",
+          "name_hash": 756808943,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 54,
+          "default": {
+            "data_int": 0,
+            "data_float": -1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VOLUMEINTENSITY",
+          "name_hash": 3702312464,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 54,
+          "default": {
+            "data_int": 0,
+            "data_float": -1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "MULTIPLIER",
+          "name_hash": 2253271262,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 40,
+          "default": {
+            "data_int": 0,
+            "data_float": -1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 54
+        },
+        {
+          "name": "DIFFUSE",
+          "hash": 2513084583,
+          "count": 50
+        },
+        {
+          "name": "MULTIPLIER",
+          "hash": 2253271262,
+          "count": 41
+        },
+        {
+          "name": "DONE",
+          "hash": 3727734586,
+          "count": 32
+        },
+        {
+          "name": "VOLUMEINTENSITY",
+          "hash": 3702312464,
+          "count": 10
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "MODIFY",
+          "hash": 4102643697,
+          "count": 61
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 54
+        },
+        {
+          "name": "DIFFUSE",
+          "hash": 2513084583,
+          "count": 50
+        },
+        {
+          "name": "MULTIPLIER",
+          "hash": 2253271262,
+          "count": 41
+        },
+        {
+          "name": "VOLUMEINTENSITY",
+          "hash": 3702312464,
+          "count": 10
+        }
+      ]
+    },
+    "OBJECTSETTRANSFORM": {
+      "hash": 1848530436,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 2
+        },
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 2
+        },
+        {
+          "name": "VALID",
+          "hash": 3385452624,
+          "count": 1
+        },
+        {
+          "name": "INVALID",
+          "hash": 1294553947,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "TRANSFORM",
+          "hash": 1266169650,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 2
+        }
+      ]
+    },
+    "ONEVENT": {
+      "hash": 1191504102,
+      "count": 401,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 399,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "[RECEIVE] Enable",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 398,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EVENT",
+          "name_hash": 2632947512,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "ply.inventory.changed",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "RECEIVED",
+          "hash": 324175937,
+          "count": 517
+        }
+      ],
+      "input_pins": []
+    },
+    "ONEVENTARGS": {
+      "hash": 2615905802,
+      "count": 4,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 4,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "[RECEIVE] Crafted Anything",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EVENT",
+          "name_hash": 2632947512,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 2,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "craft_consumable_success",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ARG2",
+          "hash": 3586282227,
+          "count": 5
+        },
+        {
+          "name": "RECEIVED",
+          "hash": 324175937,
+          "count": 4
+        },
+        {
+          "name": "ARG1",
+          "hash": 3511618656,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ARG2",
+          "hash": 3586282227,
+          "count": 5
+        },
+        {
+          "name": "ARG1",
+          "hash": 3511618656,
+          "count": 2
+        }
+      ]
+    },
+    "ONNETWORKMESSAGERECEIVED": {
+      "hash": 2545704466,
+      "count": 26,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 26,
+          "choices": [
+            "refuel_start",
+            "refuel_stop",
+            "repair_start",
+            "repair_stop",
+            "net_request_scan",
+            "do_scan",
+            "armor_kit_reject",
+            "armor_kit_accept",
+            "net_arrow_taken",
+            "net_object_taken",
+            "net_resource_taken",
+            "collect",
+            "refuel_update",
+            "refuel_done",
+            "repair_update",
+            "repair_done",
+            "armor_kit_accepted",
+            "armor_kit_rejected",
+            "lights_on",
+            "lights_off"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "refuel_start",
+            "data_stringhash_value": 2533059327,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "CHANGED",
+          "hash": 321941483,
+          "count": 26
+        }
+      ],
+      "input_pins": []
+    },
+    "ONPOSTINIT": {
+      "hash": 1448016963,
+      "count": 38,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 39
+        }
+      ],
+      "input_pins": []
+    },
+    "OUTPIN": {
+      "hash": 1613979765,
+      "count": 22,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 22,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Out",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 23
+        }
+      ]
+    },
+    "PLAYERHASUNLOCKEDSKILL": {
+      "hash": 1270579928,
+      "count": 4,
+      "values": [
+        {
+          "name": "SKILLID",
+          "name_hash": 2013623008,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 4,
+          "choices": [
+            "skill_02_12",
+            "skill_04_04",
+            "skill_04_11"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "skill_02_12",
+            "data_stringhash_value": 411326506,
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "LEVEL",
+          "name_hash": 3305457875,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 4,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 4
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 4
+        }
+      ]
+    },
+    "PLAYERISACTIVESKILL": {
+      "hash": 3708779798,
+      "count": 1,
+      "values": [
+        {
+          "name": "SKILLID",
+          "name_hash": 2013623008,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 1,
+          "choices": [
+            "skill_02_14"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "skill_02_14",
+            "data_stringhash_value": 909746160,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "PLAYERUSESKILL": {
+      "hash": 2168284701,
+      "count": 1,
+      "values": [
+        {
+          "name": "SKILLID",
+          "name_hash": 2013623008,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 1,
+          "choices": [
+            "skill_04_04"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "skill_04_04",
+            "data_stringhash_value": 1753709842,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "RAIDSEEDBASEDRANDOMNUMBER": {
+      "hash": 3614015917,
+      "count": 1,
+      "values": [
+        {
+          "name": "MIN",
+          "name_hash": 670364160,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 8
+        },
+        {
+          "name": "RAIDID",
+          "hash": 1016776606,
+          "count": 1
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 1
+        },
+        {
+          "name": "RANDOMNUMBER",
+          "hash": 2605598277,
+          "count": 1
+        },
+        {
+          "name": "FAILURE",
+          "hash": 1907838103,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 1
+        },
+        {
+          "name": "RAIDID",
+          "hash": 1016776606,
+          "count": 1
+        },
+        {
+          "name": "RANDOMNUMBER",
+          "hash": 2605598277,
+          "count": 1
+        }
+      ]
+    },
+    "REFUELVEHICLE": {
+      "hash": 2238841229,
+      "count": 1,
+      "values": [
+        {
+          "name": "FUELAMOUNT",
+          "name_hash": 98734885,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "CONSUMEDITEMAMOUNT",
+          "name_hash": 2210312456,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "CHECKINVENTORY",
+          "name_hash": 2737818850,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ITEMTOCONSUME",
+          "hash": 2639792450,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        },
+        {
+          "name": "FAILURE",
+          "hash": 1907838103,
+          "count": 1
+        },
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 1
+        },
+        {
+          "name": "STOPREFUELING",
+          "hash": 1173471008,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 1
+        },
+        {
+          "name": "ITEMTOCONSUME",
+          "hash": 2639792450,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "STOPREFUELING",
+          "hash": 1173471008,
+          "count": 1
+        }
+      ]
+    },
+    "RELAYFROM": {
+      "hash": 2690919050,
+      "count": 196,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 196,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "restart",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": []
+    },
+    "RELAYTO": {
+      "hash": 2079434948,
+      "count": 346,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 346,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "stop_check_inv",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [],
+      "input_pins": []
+    },
+    "REMOVELOCALPLAYERITEM": {
+      "hash": 522162625,
+      "count": 7,
+      "values": [
+        {
+          "name": "AMOUNT",
+          "name_hash": 3997741363,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 3,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "INCLUDESAFEHOUSESTORAGE",
+          "name_hash": 459004486,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "INCLUDERESOURCESTORAGE",
+          "name_hash": 431776015,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "KEEPEMPTYSTACK",
+          "name_hash": 3572968234,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "NOTIFYUI",
+          "name_hash": 1514604416,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 7
+        },
+        {
+          "name": "FAILURE",
+          "hash": 1907838103,
+          "count": 7
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 7
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 4
+        },
+        {
+          "name": "IGNOREBACKPACK",
+          "hash": 686069222,
+          "count": 2
+        },
+        {
+          "name": "INCLUDESAFEHOUSESTORAGE",
+          "hash": 459004486,
+          "count": 2
+        },
+        {
+          "name": "INCLUDERESOURCESTORAGE",
+          "hash": 431776015,
+          "count": 2
+        },
+        {
+          "name": "KEEPEMPTYSTACK",
+          "hash": 3572968234,
+          "count": 2
+        },
+        {
+          "name": "NOTIFYUI",
+          "hash": 1514604416,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 7
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 7
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 4
+        },
+        {
+          "name": "IGNOREBACKPACK",
+          "hash": 686069222,
+          "count": 2
+        },
+        {
+          "name": "INCLUDESAFEHOUSESTORAGE",
+          "hash": 459004486,
+          "count": 2
+        },
+        {
+          "name": "INCLUDERESOURCESTORAGE",
+          "hash": 431776015,
+          "count": 2
+        },
+        {
+          "name": "KEEPEMPTYSTACK",
+          "hash": 3572968234,
+          "count": 2
+        },
+        {
+          "name": "NOTIFYUI",
+          "hash": 1514604416,
+          "count": 2
+        }
+      ]
+    },
+    "REPAIRCOMPANIONARMOR": {
+      "hash": 2813722032,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 1
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "AMOUNT",
+          "hash": 3997741363,
+          "count": 1
+        }
+      ]
+    },
+    "REPAIRVEHICLE": {
+      "hash": 2214661342,
+      "count": 1,
+      "values": [
+        {
+          "name": "REPAIRAMOUNT",
+          "name_hash": 2562154448,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 10000.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "CONSUMEDITEMAMOUNT",
+          "name_hash": 2210312456,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "CHECKINVENTORY",
+          "name_hash": 2737818850,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "CHECKSTASH",
+          "name_hash": 921920620,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 1,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 1
+        },
+        {
+          "name": "ITEMTOCONSUME",
+          "hash": 2639792450,
+          "count": 1
+        },
+        {
+          "name": "FAILURE",
+          "hash": 1907838103,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VEHICLE",
+          "hash": 4142017048,
+          "count": 1
+        },
+        {
+          "name": "ITEMTOCONSUME",
+          "hash": 2639792450,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "RESETLOOTCRATE": {
+      "hash": 1419303499,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "REVIVEPLAYER": {
+      "hash": 2276310145,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        },
+        {
+          "name": "HEALTHAMOUNT",
+          "hash": 1881851364,
+          "count": 2
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 2
+        },
+        {
+          "name": "HEALTHAMOUNT",
+          "hash": 1881851364,
+          "count": 2
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        }
+      ]
+    },
+    "SENDEVENT": {
+      "hash": 3694444989,
+      "count": 411,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 411,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "[SEND] Interact success",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 411,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EVENT",
+          "name_hash": 2632947512,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "fm050_obj100_dia010_13_play",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 171
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 518
+        }
+      ]
+    },
+    "SETBOOL": {
+      "hash": 1962689376,
+      "count": 240,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 243
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 190
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 243
+        },
+        {
+          "name": "TRUE",
+          "hash": 4285219293,
+          "count": 194
+        },
+        {
+          "name": "FALSE",
+          "hash": 419103526,
+          "count": 191
+        }
+      ]
+    },
+    "SETCOLLECTED": {
+      "hash": 3674215514,
+      "count": 7,
+      "values": [
+        {
+          "name": "ISCOLLECTED",
+          "name_hash": 2053082563,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 2,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "COLLECTABLE",
+          "hash": 3477344209,
+          "count": 7
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 7
+        },
+        {
+          "name": "ISCOLLECTED",
+          "hash": 2053082563,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 7
+        },
+        {
+          "name": "COLLECTABLE",
+          "hash": 3477344209,
+          "count": 7
+        },
+        {
+          "name": "ISCOLLECTED",
+          "hash": 2053082563,
+          "count": 4
+        }
+      ]
+    },
+    "SETCRAFTINGSCREENTARGET": {
+      "hash": 21110805,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "EQUIPMENTHASH",
+          "hash": 2958130457,
+          "count": 1
+        },
+        {
+          "name": "COUNT",
+          "hash": 320175888,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "EQUIPMENTHASH",
+          "hash": 2958130457,
+          "count": 1
+        },
+        {
+          "name": "COUNT",
+          "hash": 320175888,
+          "count": 1
+        }
+      ]
+    },
+    "SETFACTION": {
+      "hash": 2565593501,
+      "count": 4,
+      "values": [
+        {
+          "name": "FACTION",
+          "name_hash": 1162688015,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 2,
+          "choices": [
+            "FACTION_ROBOT",
+            "FACTION_NEUTRAL"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "FACTION_ROBOT",
+            "data_stringhash_value": 2268051423,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 4
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 4
+        },
+        {
+          "name": "FAIL",
+          "hash": 3765297697,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 4
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 4
+        }
+      ]
+    },
+    "SETFLOAT": {
+      "hash": 3399072695,
+      "count": 19,
+      "values": [
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 1,
+          "default": {
+            "data_int": 0,
+            "data_float": 100000.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 21
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 19
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 14
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 19
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 19
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 14
+        }
+      ]
+    },
+    "SETHASHSTRING": {
+      "hash": 3206944534,
+      "count": 15,
+      "values": [
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 9,
+          "choices": [
+            "interact_unlock",
+            "interact_picklock",
+            "buttonhint_door_locked_no_skill",
+            "buttonhint_door_locked_no_lockpick",
+            "interact_revive_level_1",
+            "interact_revive_level_0",
+            "interact_revive_level_2",
+            "enter_vehicle_disabled_mp",
+            "enter_vehicle_disabled_by_not_allowed_vehicle"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "interact_unlock",
+            "data_stringhash_value": 757417627,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 18
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 15
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 17
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 15
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 6
+        }
+      ]
+    },
+    "SETHEALTH": {
+      "hash": 806187205,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 1
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        },
+        {
+          "name": "HEALTH",
+          "hash": 3576388549,
+          "count": 1
+        }
+      ]
+    },
+    "SETINT": {
+      "hash": 369987489,
+      "count": 19,
+      "values": [
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 5,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 19
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 15
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 7
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 20
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 19
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 7
+        }
+      ]
+    },
+    "SETMISSIONVARIABLE": {
+      "hash": 255511200,
+      "count": 8,
+      "values": [
+        {
+          "name": "OPERATOR",
+          "name_hash": 2522579866,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 3,
+          "choices": [
+            "OPERATOR_ADD"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "OPERATOR_ADD",
+            "data_stringhash_value": 2136656143,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VARIABLE",
+          "hash": 77003988,
+          "count": 8
+        },
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 8
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 8
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 3
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VARIABLE",
+          "hash": 77003988,
+          "count": 8
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 8
+        },
+        {
+          "name": "MISSIONQUERY",
+          "hash": 313951227,
+          "count": 8
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 3
+        }
+      ]
+    },
+    "SETRANDOMFLOAT": {
+      "hash": 945676585,
+      "count": 23,
+      "values": [
+        {
+          "name": "MAX",
+          "name_hash": 4000489472,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 22,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "MIN",
+          "name_hash": 670364160,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 12,
+          "default": {
+            "data_int": 0,
+            "data_float": 1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 25
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 23
+        },
+        {
+          "name": "MIN",
+          "hash": 670364160,
+          "count": 5
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 5
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 29
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 23
+        },
+        {
+          "name": "MIN",
+          "hash": 670364160,
+          "count": 5
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 5
+        }
+      ]
+    },
+    "SETRANDOMINT": {
+      "hash": 1635179367,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "MIN",
+          "hash": 670364160,
+          "count": 1
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 1
+        },
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "RESULT",
+          "hash": 1640947878,
+          "count": 1
+        },
+        {
+          "name": "MIN",
+          "hash": 670364160,
+          "count": 1
+        },
+        {
+          "name": "MAX",
+          "hash": 4000489472,
+          "count": 1
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        }
+      ]
+    },
+    "SETVECTOR": {
+      "hash": 3468439428,
+      "count": 4,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 4
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 4
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 4
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 6
+        },
+        {
+          "name": "DESTINATION",
+          "hash": 102398401,
+          "count": 4
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 4
+        }
+      ]
+    },
+    "SPAWNATTACHENTITY": {
+      "hash": 1284368673,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "SPAWNTAG",
+          "hash": 3181696015,
+          "count": 2
+        },
+        {
+          "name": "ATTACHTARGET",
+          "hash": 134955001,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "ATTACHTARGET",
+          "hash": 134955001,
+          "count": 2
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "SPAWNTAG",
+          "hash": 3181696015,
+          "count": 2
+        }
+      ]
+    },
+    "START": {
+      "hash": 1765270391,
+      "count": 45,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 50
+        }
+      ],
+      "input_pins": []
+    },
+    "STRINGTOHASHSTRING": {
+      "hash": 2478854404,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "HASHSTRING",
+          "hash": 1871455218,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        },
+        {
+          "name": "STRING",
+          "hash": 2006000765,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "HASHSTRING",
+          "hash": 1871455218,
+          "count": 1
+        },
+        {
+          "name": "STRING",
+          "hash": 2006000765,
+          "count": 1
+        }
+      ]
+    },
+    "SWITCHINT3": {
+      "hash": 2125204617,
+      "count": 6,
+      "values": [
+        {
+          "name": "RHS2",
+          "name_hash": 1102650640,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 6,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "RHS3",
+          "name_hash": 64683713,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 6,
+          "default": {
+            "data_int": 2,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "LHS",
+          "hash": 1659408658,
+          "count": 6
+        },
+        {
+          "name": "CASE1",
+          "hash": 2686587414,
+          "count": 6
+        },
+        {
+          "name": "CASE2",
+          "hash": 2261494927,
+          "count": 6
+        },
+        {
+          "name": "CASE3",
+          "hash": 2283739974,
+          "count": 6
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "LHS",
+          "hash": 1659408658,
+          "count": 6
+        },
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 6
+        }
+      ]
+    },
+    "UPDATEEFFECTPARAMETER": {
+      "hash": 1485599786,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "PARAMETERNAME",
+          "hash": 1890534737,
+          "count": 1
+        },
+        {
+          "name": "EFFECT",
+          "hash": 3556847992,
+          "count": 1
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 1
+        },
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        },
+        {
+          "name": "EFFECT",
+          "hash": 3556847992,
+          "count": 1
+        },
+        {
+          "name": "PARAMETERNAME",
+          "hash": 1890534737,
+          "count": 1
+        }
+      ]
+    },
+    "VARIABLEBOOL": {
+      "hash": 2173453902,
+      "count": 227,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 227,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Enabled",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 118,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 69,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "REPLICATES",
+          "name_hash": 90449901,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 3,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 613
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 613
+        }
+      ]
+    },
+    "VARIABLEECONQUERINGACTION": {
+      "hash": 1762469901,
+      "count": 2,
+      "values": [
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "ACTION_DISMANTLE_ALL"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "ACTION_DISMANTLE_ALL",
+            "data_stringhash_value": 1572189385,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 2
+        }
+      ]
+    },
+    "VARIABLEEFACTION": {
+      "hash": 1340724245,
+      "count": 1,
+      "values": [
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 1,
+          "choices": [
+            "FACTION_NEUTRAL"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "FACTION_NEUTRAL",
+            "data_stringhash_value": 2199181884,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 1
+        }
+      ]
+    },
+    "VARIABLEFLOAT": {
+      "hash": 723924382,
+      "count": 138,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 138,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Tick rate",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 89,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 75,
+          "default": {
+            "data_int": 0,
+            "data_float": -1.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 326
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 326
+        }
+      ]
+    },
+    "VARIABLEGAMEOBJECT": {
+      "hash": 1071439298,
+      "count": 251,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 251,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Look at object",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 249,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 474
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 474
+        }
+      ]
+    },
+    "VARIABLEHASHSTRING": {
+      "hash": 4084584204,
+      "count": 208,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 155,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Action",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "HASHSTRING",
+          "type_hash": 1871455218,
+          "count": 130,
+          "choices": [
+            "interact_take",
+            "interface_header_inventory_full",
+            "interact_bike_refuel",
+            "interact_bike_repair",
+            "none",
+            "equipment_consumable_repairkit_01",
+            "interact_door_open",
+            "equipment_consumable_fuelcan_01",
+            "interact_bike_refueled",
+            "interact_bike_fuel_needed",
+            "interact_bike_repaired",
+            "interact_bike_repairkit_needed",
+            "equipment_ammo_12ga_slug_01",
+            "equipment_ammo_launcher_explosive",
+            "use_hold",
+            "interact_door_close",
+            "interact_unlock",
+            "buttonhint_door_nopower",
+            "interact_search",
+            "interact_revive_disabled",
+            "armor_kit_equip_response__rigid_object_network_id",
+            "rigid_object_network_component_id",
+            "equipment_optics_binoculars_01",
+            "interact_companion_not_owner",
+            "interact_companion_inspect",
+            "schematic_equipment_consumable_firstaid_simple_01_q1",
+            "equipment_ammo_12ga_slug_alpha_01_q6",
+            "equipment_ammo_12ga_slug_beta_01_q6",
+            "equipment_ammo_243_alpha_01_q6",
+            "equipment_ammo_243_fmj_01",
+            "equipment_ammo_243_beta_01_q6",
+            "equipment_ammo_243_sp_01",
+            "equipment_ammo_270_alpha_01_q6",
+            "equipment_ammo_270_fmj_01",
+            "equipment_ammo_270_beta_01_q6",
+            "equipment_ammo_270_sp_01",
+            "equipment_ammo_32acp_alpha_01_q6",
+            "equipment_ammo_32acp_fmj_01",
+            "equipment_ammo_32acp_beta_01_q6",
+            "equipment_ammo_32acp_hp_01",
+            "equipment_ammo_44m_alpha_01_q6",
+            "equipment_ammo_44m_fmj_01",
+            "equipment_ammo_44m_beta_01_q6",
+            "equipment_ammo_44m_hp_01",
+            "equipment_ammo_50_alpha_01_q6",
+            "equipment_ammo_50_fmj_01",
+            "equipment_ammo_50_beta_01_q6",
+            "equipment_ammo_50_ap_01",
+            "equipment_ammo_556_alpha_01_q6",
+            "equipment_ammo_556_fmj_01",
+            "equipment_ammo_556_beta_01_q6",
+            "equipment_ammo_556_ap_01",
+            "equipment_ammo_762_alpha_01_q6",
+            "equipment_ammo_762_fmj_01",
+            "equipment_ammo_762_beta_01_q6",
+            "equipment_ammo_762_ap_01",
+            "equipment_ammo_9mm_alpha_01_q6",
+            "equipment_ammo_9mm_fmj_01",
+            "equipment_ammo_9mm_alpha_02_q6",
+            "equipment_ammo_9mm_fmj_02",
+            "equipment_ammo_9mm_beta_01_q6",
+            "equipment_ammo_9mm_ap_01",
+            "equipment_ammo_9mm_beta_02_q6",
+            "equipment_ammo_9mm_ap_02",
+            "equipment_ammo_launcher_alpha_q6",
+            "equipment_ammo_launcher_beta_q6",
+            "equipment_ammo_batterymag",
+            "use_apex_storage",
+            "use_apparel_crafting_station",
+            "interact_ammo_station",
+            "equipment_lockpick_01",
+            "buttonhint_door_locked_mission",
+            "interact_door_blocked",
+            "use_fmtel_station",
+            "interact_fnix_door_hack",
+            "interact_fnix_door_locked",
+            "interact_hack_console",
+            "building_resource_building_cooldown",
+            "homebase_horde_easy",
+            "use_recycling_station",
+            "interact_revive",
+            "equipment_consumable_adrenaline_01",
+            "use_storage_station",
+            "interact_switch",
+            "interact_disabled_host",
+            "use_vehicle_station",
+            "enter_vehicle",
+            "explosive",
+            "restore_amount",
+            "armor_kit_equip_request__armor_id",
+            "animals"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "interact_take",
+            "data_stringhash_value": 3733920398,
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 81,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 316
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 316
+        }
+      ]
+    },
+    "VARIABLEINT": {
+      "hash": 2174331197,
+      "count": 105,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 104,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "[Item]  Item Amount",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 68,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "INT",
+          "type_hash": 3343518558,
+          "count": 55,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "REPLICATES",
+          "name_hash": 90449901,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 3,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 254
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 254
+        }
+      ]
+    },
+    "VARIABLESTRING": {
+      "hash": 1520714326,
+      "count": 10,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 10,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "Spawn Tag",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 8,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 12
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 12
+        }
+      ]
+    },
+    "VARIABLEVECTOR": {
+      "hash": 3038115870,
+      "count": 18,
+      "values": [
+        {
+          "name": "NAME",
+          "name_hash": 2323745631,
+          "type": "STRING",
+          "type_hash": 2006000765,
+          "count": 18,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "default",
+            "data_vector3f": null
+          }
+        },
+        {
+          "name": "VALUE",
+          "name_hash": 1717068221,
+          "type": "VECTOR3F",
+          "type_hash": 3885708287,
+          "count": 11,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": [
+              -1.0,
+              -1.0,
+              -1.0
+            ]
+          }
+        },
+        {
+          "name": "EXPOSE",
+          "name_hash": 4134113507,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 7,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 58
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "VALUE",
+          "hash": 1717068221,
+          "count": 58
+        }
+      ]
+    },
+    "WAITFOR": {
+      "hash": 2652029382,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "TEST",
+          "hash": 558130599,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 4
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 2
+        }
+      ]
+    },
+    "WAITFORCONTROLLERCHANGE": {
+      "hash": 2905538470,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OWNER",
+          "hash": 2430437309,
+          "count": 2
+        },
+        {
+          "name": "TARGET",
+          "hash": 2991385102,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 1
+        },
+        {
+          "name": "TARGET",
+          "hash": 2991385102,
+          "count": 1
+        }
+      ]
+    },
+    "WAITFORDURATION": {
+      "hash": 160446663,
+      "count": 63,
+      "values": [
+        {
+          "name": "DURATION",
+          "name_hash": 397048589,
+          "type": "FLOAT",
+          "type_hash": 1963276637,
+          "count": 33,
+          "default": {
+            "data_int": 0,
+            "data_float": 0.5,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "DONE",
+          "hash": 3727734586,
+          "count": 66
+        },
+        {
+          "name": "DURATION",
+          "hash": 397048589,
+          "count": 30
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 76
+        },
+        {
+          "name": "CANCEL",
+          "hash": 950848425,
+          "count": 50
+        },
+        {
+          "name": "DURATION",
+          "hash": 397048589,
+          "count": 30
+        }
+      ]
+    },
+    "WAITFORHIT": {
+      "hash": 3088905929,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 1
+        },
+        {
+          "name": "DAMAGE",
+          "hash": 4122422447,
+          "count": 1
+        },
+        {
+          "name": "DAMAGETYPE",
+          "hash": 3008503418,
+          "count": 1
+        },
+        {
+          "name": "HIT",
+          "hash": 3754553926,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 2
+        },
+        {
+          "name": "DAMAGETYPE",
+          "hash": 3008503418,
+          "count": 1
+        },
+        {
+          "name": "DAMAGE",
+          "hash": 4122422447,
+          "count": 1
+        },
+        {
+          "name": "CANCEL",
+          "hash": 950848425,
+          "count": 1
+        },
+        {
+          "name": "OBJECT",
+          "hash": 2288306429,
+          "count": 1
+        }
+      ]
+    },
+    "WAITFORINTERACT": {
+      "hash": 922462688,
+      "count": 44,
+      "values": [
+        {
+          "name": "PRESSTOHOLD",
+          "name_hash": 3827715658,
+          "type": "BOOL",
+          "type_hash": 3712765729,
+          "count": 3,
+          "default": {
+            "data_int": 1,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 51
+        },
+        {
+          "name": "USEACTION",
+          "hash": 644340755,
+          "count": 44
+        },
+        {
+          "name": "LOOKAT",
+          "hash": 4026075691,
+          "count": 44
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 44
+        },
+        {
+          "name": "ISDISABLED",
+          "hash": 115762963,
+          "count": 20
+        },
+        {
+          "name": "DISABLEDBUTTONHINT",
+          "hash": 2398381776,
+          "count": 20
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 4
+        },
+        {
+          "name": "TIMERSTART",
+          "hash": 768702798,
+          "count": 3
+        },
+        {
+          "name": "TIMERSTOP",
+          "hash": 386471449,
+          "count": 3
+        },
+        {
+          "name": "PRESSTOHOLD",
+          "hash": 3827715658,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "STOP",
+          "hash": 1818177709,
+          "count": 81
+        },
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 68
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 44
+        },
+        {
+          "name": "LOOKAT",
+          "hash": 4026075691,
+          "count": 44
+        },
+        {
+          "name": "USEACTION",
+          "hash": 644340755,
+          "count": 44
+        },
+        {
+          "name": "ISDISABLED",
+          "hash": 115762963,
+          "count": 20
+        },
+        {
+          "name": "DISABLEDBUTTONHINT",
+          "hash": 2398381776,
+          "count": 20
+        },
+        {
+          "name": "ITEMNAME",
+          "hash": 2400088382,
+          "count": 4
+        },
+        {
+          "name": "PRESSTOHOLD",
+          "hash": 3827715658,
+          "count": 1
+        }
+      ]
+    },
+    "WAITFORINTERACTEXTENDED": {
+      "hash": 2510310534,
+      "count": 5,
+      "values": [
+        {
+          "name": "EXTTYPE",
+          "name_hash": 2412466868,
+          "type": "ENUM",
+          "type_hash": 2914647750,
+          "count": 5,
+          "choices": [
+            "INTERACT_EXT_TYPE_REFUEL",
+            "INTERACT_EXT_TYPE_REPAIR",
+            "INTERACT_EXT_TYPE_START_HORDE_MISSION"
+          ],
+          "default": {
+            "data_int": 0,
+            "data_float": 0.0,
+            "data_string": "",
+            "data_stringhash": "INTERACT_EXT_TYPE_REFUEL",
+            "data_stringhash_value": 1231833514,
+            "data_vector3f": null
+          }
+        }
+      ],
+      "output_pins": [
+        {
+          "name": "STOPPED",
+          "hash": 852452007,
+          "count": 9
+        },
+        {
+          "name": "STARTED",
+          "hash": 3843994483,
+          "count": 8
+        },
+        {
+          "name": "TRIGGERREQUIRED",
+          "hash": 1719682777,
+          "count": 5
+        },
+        {
+          "name": "USEACTION",
+          "hash": 644340755,
+          "count": 5
+        },
+        {
+          "name": "TRIGGEROPTIONAL",
+          "hash": 311726303,
+          "count": 5
+        },
+        {
+          "name": "PROMPT",
+          "hash": 1068739684,
+          "count": 4
+        },
+        {
+          "name": "ITEMNOTOWNEDPROMPT",
+          "hash": 707262277,
+          "count": 4
+        },
+        {
+          "name": "PERCENTAGEMAXEDPROMPT",
+          "hash": 488588662,
+          "count": 4
+        },
+        {
+          "name": "ITEM",
+          "hash": 792297769,
+          "count": 4
+        },
+        {
+          "name": "PERCENTAGE",
+          "hash": 3187659213,
+          "count": 4
+        },
+        {
+          "name": "PRESSTOHOLD",
+          "hash": 3827715658,
+          "count": 4
+        },
+        {
+          "name": "COMPLETED",
+          "hash": 1019893123,
+          "count": 3
+        },
+        {
+          "name": "CONTROLPOINT",
+          "hash": 3975117272,
+          "count": 1
+        },
+        {
+          "name": "DISABLEDPROMPT",
+          "hash": 1822274232,
+          "count": 1
+        },
+        {
+          "name": "DISABLED",
+          "hash": 106318898,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "STOP",
+          "hash": 1818177709,
+          "count": 21
+        },
+        {
+          "name": "START",
+          "hash": 1765270391,
+          "count": 6
+        },
+        {
+          "name": "TRIGGERREQUIRED",
+          "hash": 1719682777,
+          "count": 5
+        },
+        {
+          "name": "TRIGGEROPTIONAL",
+          "hash": 311726303,
+          "count": 5
+        },
+        {
+          "name": "USEACTION",
+          "hash": 644340755,
+          "count": 5
+        },
+        {
+          "name": "ITEM",
+          "hash": 792297769,
+          "count": 4
+        },
+        {
+          "name": "PROMPT",
+          "hash": 1068739684,
+          "count": 4
+        },
+        {
+          "name": "PERCENTAGEMAXEDPROMPT",
+          "hash": 488588662,
+          "count": 4
+        },
+        {
+          "name": "ITEMNOTOWNEDPROMPT",
+          "hash": 707262277,
+          "count": 4
+        },
+        {
+          "name": "PERCENTAGE",
+          "hash": 3187659213,
+          "count": 4
+        },
+        {
+          "name": "PRESSTOHOLD",
+          "hash": 3827715658,
+          "count": 4
+        },
+        {
+          "name": "DISABLED",
+          "hash": 106318898,
+          "count": 1
+        },
+        {
+          "name": "DISABLEDPROMPT",
+          "hash": 1822274232,
+          "count": 1
+        },
+        {
+          "name": "CONTROLPOINT",
+          "hash": 3975117272,
+          "count": 1
+        }
+      ]
+    },
+    "WAITFORLOOTCRATECLOSED": {
+      "hash": 1887162429,
+      "count": 2,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 2
+        },
+        {
+          "name": "OUT",
+          "hash": 2593297034,
+          "count": 2
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 5
+        },
+        {
+          "name": "LOOTCRATE",
+          "hash": 1512500019,
+          "count": 2
+        }
+      ]
+    },
+    "WAITFORTRIGGERCHANGE": {
+      "hash": 1108444225,
+      "count": 7,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "DEACTIVATED",
+          "hash": 3244675144,
+          "count": 11
+        },
+        {
+          "name": "ACTIVATED",
+          "hash": 591447131,
+          "count": 11
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 7
+        },
+        {
+          "name": "INSIDEOBJECT",
+          "hash": 3247777699,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 18
+        },
+        {
+          "name": "TRIGGER",
+          "hash": 868762980,
+          "count": 7
+        },
+        {
+          "name": "INSIDEOBJECT",
+          "hash": 3247777699,
+          "count": 1
+        }
+      ]
+    },
+    "WAITONEFRAME": {
+      "hash": 3975140449,
+      "count": 75,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "DONE",
+          "hash": 3727734586,
+          "count": 95
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "WAIT",
+          "hash": 2516570072,
+          "count": 92
+        }
+      ]
+    },
+    "WORLDBASEDCHANCE": {
+      "hash": 3392312140,
+      "count": 1,
+      "values": [],
+      "output_pins": [
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        },
+        {
+          "name": "CHANCE",
+          "hash": 3085810731,
+          "count": 1
+        },
+        {
+          "name": "SUCCESS",
+          "hash": 1605121582,
+          "count": 1
+        },
+        {
+          "name": "FAILURE",
+          "hash": 1907838103,
+          "count": 1
+        }
+      ],
+      "input_pins": [
+        {
+          "name": "IN",
+          "hash": 2358327264,
+          "count": 2
+        },
+        {
+          "name": "GAMEOBJECT",
+          "hash": 502139768,
+          "count": 1
+        },
+        {
+          "name": "CHANCE",
+          "hash": 3085810731,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "pin_names": {
+    "ACTION": 2914377192,
+    "ACTIVATED": 591447131,
+    "ACTIVE": 1656990135,
+    "ADDEND0": 673296065,
+    "ADDEND1": 4126377482,
+    "AMMOTYPE": 647505069,
+    "AMOUNT": 3997741363,
+    "AMOUNT1": 4279479951,
+    "AMOUNT2": 1645929673,
+    "AMOUNT3": 1021725651,
+    "ANIMATIONMODIFIER": 4236350615,
+    "ARG1": 3511618656,
+    "ARG2": 3586282227,
+    "ATTACHTARGET": 134955001,
+    "BACKWARDS": 1328825475,
+    "BLACKBOARD": 79733659,
+    "BOTHOPENED": 3830267596,
+    "BRINGINVENTORY": 1120651794,
+    "BUILDING": 1512423373,
+    "CANCEL": 950848425,
+    "CASE 01": 2378289029,
+    "CASE 02": 129068244,
+    "CASE 03": 1525686726,
+    "CASE 04": 77337212,
+    "CASE 05": 386014026,
+    "CASE 06": 2293948341,
+    "CASE 07": 8650857,
+    "CASE 08": 1572046677,
+    "CASE 09": 655010629,
+    "CASE 10": 430313265,
+    "CASE 11": 3234005479,
+    "CASE1": 2686587414,
+    "CASE2": 2261494927,
+    "CASE3": 2283739974,
+    "CENTER": 4002101313,
+    "CHANCE": 3085810731,
+    "CHANGED": 321941483,
+    "CHARACTER": 1724943529,
+    "CHECK": 2200519442,
+    "CHECKOBJECT": 949081081,
+    "CLOSE": 3098440619,
+    "CLOSEA": 4015013185,
+    "CLOSEB": 4192768270,
+    "CLOSED": 1461718550,
+    "COLLECTABLE": 3477344209,
+    "COMPANION": 39054124,
+    "COMPLETED": 1019893123,
+    "CONTENTKEY": 882172750,
+    "CONTROLPOINT": 3975117272,
+    "CONTROLPOINTINDEX": 3287613156,
+    "CONTROLPOINTSPAWNED": 1149459678,
+    "COUNT": 320175888,
+    "CP": 3759153787,
+    "CROUCH": 4162239795,
+    "CURRENCY": 2420111350,
+    "CURRENTOFFSET": 4211971405,
+    "DAMAGE": 4122422447,
+    "DAMAGEFLAGINDEX": 2487090245,
+    "DAMAGETYPE": 3008503418,
+    "DEACTIVATED": 3244675144,
+    "DECREMENT": 1148783848,
+    "DESTINATION": 102398401,
+    "DIFFERENCE": 2375304745,
+    "DIFFICULTY": 1485188162,
+    "DIFFICULTYLEVEL": 1488321021,
+    "DIFFUSE": 2513084583,
+    "DISABLE": 2269247908,
+    "DISABLED": 106318898,
+    "DISABLEDBUTTONHINT": 2398381776,
+    "DISABLEDPROMPT": 1822274232,
+    "DISTANCE": 3353371736,
+    "DIVIDEND": 4273821507,
+    "DIVISOR": 512973017,
+    "DONE": 3727734586,
+    "DURATION": 397048589,
+    "EFFECT": 3556847992,
+    "ENABLE": 519827954,
+    "ENABLED": 3230919399,
+    "EQUIPMENTHASH": 2958130457,
+    "EQUIPMENTNAME": 3010041191,
+    "FACTION": 1162688015,
+    "FAIL": 3765297697,
+    "FAILED": 3667236669,
+    "FAILURE": 1907838103,
+    "FALSE": 419103526,
+    "FROM": 2152601537,
+    "FUELLEVEL": 421236074,
+    "GAMEOBJECT": 502139768,
+    "GATESTATE": 190634432,
+    "HASH": 1452502099,
+    "HASHSTRING": 1871455218,
+    "HEALTH": 3576388549,
+    "HEALTHAMOUNT": 1881851364,
+    "HIT": 3754553926,
+    "IDENTIFIER": 3764797759,
+    "IGNOREBACKPACK": 686069222,
+    "IN": 2358327264,
+    "IN2": 3778314132,
+    "INACTIVE": 3894881231,
+    "INCLUDERESOURCESTORAGE": 431776015,
+    "INCLUDESAFEHOUSESTORAGE": 459004486,
+    "INCREMENT": 1535695964,
+    "INSIDE": 849966679,
+    "INSIDEOBJECT": 3247777699,
+    "INVALID": 1294553947,
+    "ISCOLLECTED": 2053082563,
+    "ISDISABLED": 115762963,
+    "ISOPENED": 3019465974,
+    "ITEM": 792297769,
+    "ITEMAMOUNT": 2306691218,
+    "ITEMAMOUNT2": 1009374850,
+    "ITEMAMOUNT3": 2328451721,
+    "ITEMNAME": 2400088382,
+    "ITEMNAME1": 626061218,
+    "ITEMNAME2": 2885573284,
+    "ITEMNAME3": 1913316369,
+    "ITEMNAMENOQUALITY": 577030241,
+    "ITEMNOTOWNEDPROMPT": 707262277,
+    "ITEMTOCONSUME": 2639792450,
+    "KEEPEMPTYSTACK": 3572968234,
+    "KEY": 585339369,
+    "LERPING": 2524036091,
+    "LEVEL": 3305457875,
+    "LHS": 1659408658,
+    "LOOKAT": 4026075691,
+    "LOOTCRATE": 1512500019,
+    "MAX": 4000489472,
+    "MIN": 670364160,
+    "MINUEND": 2927077602,
+    "MISSIONQUERY": 313951227,
+    "MODIFY": 4102643697,
+    "MULTIPLIER": 2253271262,
+    "NAMEID": 1104110534,
+    "NETCOMPONENTID": 1832928540,
+    "NEWSTATE": 572648802,
+    "NOTIFYUI": 1514604416,
+    "OBJECT": 2288306429,
+    "OPEN": 3830042722,
+    "OPENA": 3206610877,
+    "OPENB": 3099131907,
+    "OPENED": 1554008136,
+    "OUT": 2593297034,
+    "OUT2": 921794964,
+    "OUTSIDE": 2435715360,
+    "OWNER": 2430437309,
+    "PARAMETERNAME": 1890534737,
+    "PERCENTAGE": 3187659213,
+    "PERCENTAGEMAXEDPROMPT": 488588662,
+    "PLAYER": 1033872029,
+    "POOLBUDGET": 289858282,
+    "POS": 3471960877,
+    "POS1": 2406863565,
+    "POS2": 3766659264,
+    "POSITION": 1426637625,
+    "PRESSTOHOLD": 3827715658,
+    "PROMPT": 1068739684,
+    "PRONE": 4183665158,
+    "Q1": 4092685150,
+    "Q2": 462067206,
+    "Q3": 728357204,
+    "Q4": 2022905145,
+    "Q5": 3895267505,
+    "Q6": 510977619,
+    "QUALITY": 2080361359,
+    "QUOTIENT": 1630639604,
+    "RAIDID": 1016776606,
+    "RANDOMNUMBER": 2605598277,
+    "REAPER": 1644176111,
+    "RECEIVED": 324175937,
+    "REMOTE": 207950512,
+    "REPAIR": 1815112834,
+    "RESULT": 1640947878,
+    "ROTATOR": 1941122707,
+    "SETSTATE": 94609197,
+    "SHOW": 2466777027,
+    "SOURCE": 2945734349,
+    "SPAWNTAG": 3181696015,
+    "SPLINE": 4167942718,
+    "STAND": 2119175693,
+    "START": 1765270391,
+    "STARTED": 3843994483,
+    "STATE": 1915593856,
+    "STATEOBJECT": 744902770,
+    "STOP": 1818177709,
+    "STOPPED": 852452007,
+    "STOPREFUELING": 1173471008,
+    "STRING": 2006000765,
+    "SUBTRAHEND": 4058341308,
+    "SUCCEEDED": 4043096578,
+    "SUCCESS": 1605121582,
+    "SUM": 3410567483,
+    "SWITCH": 631190807,
+    "SWITCH ON INT": 3942700801,
+    "TAG": 1760334013,
+    "TARGET": 2991385102,
+    "TARGET OFFSET": 3055394853,
+    "TARGETOFFSET": 3360875064,
+    "TEST": 558130599,
+    "TEXT": 1579717384,
+    "TIME": 3709823509,
+    "TIMERSTART": 768702798,
+    "TIMERSTOP": 386471449,
+    "TO": 3364658721,
+    "TRANSFORM": 1266169650,
+    "TRIGGER": 868762980,
+    "TRIGGEROPTIONAL": 311726303,
+    "TRIGGERREQUIRED": 1719682777,
+    "TRUE": 4285219293,
+    "UNITHEALTH": 2700420460,
+    "UPDATE": 819433641,
+    "USEACTION": 644340755,
+    "VALID": 3385452624,
+    "VALUE": 1717068221,
+    "VAR0": 1682787834,
+    "VAR1": 3883440604,
+    "VARIABLE": 77003988,
+    "VARIN0": 2475031079,
+    "VARIN1": 2156159477,
+    "VEHICLE": 4142017048,
+    "VOLUMEINTENSITY": 3702312464,
+    "VULTURE": 4144642338,
+    "WAIT": 2516570072,
+    "WEAPON QUALITY": 497942485,
+    "X": 2858068265,
+    "Y": 1726648798,
+    "Z": 4226354240,
+    "[IN] OBJECT": 2520916713
+  },
+  "value_types": {
+    "BOOL": 3712765729,
+    "ENUM": 2914647750,
+    "FLOAT": 1963276637,
+    "GAMEOBJECT": 502139768,
+    "HASHSTRING": 1871455218,
+    "INT": 3343518558,
+    "STRING": 2006000765,
+    "VECTOR3F": 3885708287
+  }
+}

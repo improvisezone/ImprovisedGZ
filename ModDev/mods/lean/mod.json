@@ -1,0 +1,9 @@
+{
+  "name": "lean",
+  "title": "Lean (Q / E) + Freelook (Alt)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature: hold Q or E to lean (roll the camera and HUD viewmodel left or right), or hold Alt for freelook (turn the view with the mouse while the character keeps facing forward). In the F8 mod menu you can change all three keys to any keyboard key or mouse button. The loader DLL changes the first-person camera matrix at runtime; no game files are deployed. Single-player/offline use only.",
+  "builtin": "lean",
+  "created": "2026-12-23T12:00:00"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "ballistics",
+  "title": "Ballistics: Bullet Drop & Calibers",
+  "version": "1.4",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature: simple bullet drop and caliber physics for your gunfire. Each caliber (9mm, .32, .44, .45, 5.56, 7.62x39, 7.62x54R, 7.62x51, .243, .270, .50 BMG, 12ga) has its own muzzle velocity, bullet mass, drag and zero range. The shot line is solved with gravity and air drag over the distance to the aim point under the crosshair, so slow calibers drop more and fast calibers stay flat. Tick this mod in the F8 mod menu; drop strength and other tuning are adjustable there. Sight zeroing is optional (off by default), so the bullet drops below the aim line at all ranges. Your own bullet damage is multiplied (default 1.25x, adjustable 0.25x-3x) for machine damage. Peer and machine weapons are not changed. No game files are deployed. Single-player/offline use only.",
+  "builtin": "ballistics",
+  "created": "2026-12-23T20:00:00"
+}

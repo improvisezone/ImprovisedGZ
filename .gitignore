@@ -1,0 +1,41 @@
+# Local working data (never commit game-derived files)
+/extracted/
+/decoded/
+/dropzone/
+/backups/
+/state/
+/logs/
+*.log
+
+# Game-derived asset formats
+*.arc
+*.tab
+*.aaf
+*.sarc
+*.adf
+*.rtpc
+*.avtx
+*.ddsc
+*.cfx
+*.dds
+*.riff
+*.modelc
+*.meshc
+*.hrmeshc
+*.graphc
+*.epe
+*.blo
+*.bin
+
+# Tools and editable data
+__pycache__/
+*.pyc
+*.bak
+Thumbs.db
+.DS_Store
+
+# Built executable is attached to GitHub Releases, not committed (see build-studio.ps1)
+/ImprovisedGZStudio/*.exe
+/.venv-studio/
+/apps/gz-asset-studio/build/
+/apps/gz-asset-studio/dist/

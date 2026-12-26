@@ -1,0 +1,9 @@
+{
+  "name": "vault",
+  "title": "Vaulting",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature: press V (changeable in the F8 menu) while facing a low object that is slightly higher than you to vault onto it. The loader probes the obstacle with physics rays, moves the character up and over in a smooth arc, holsters the item you are holding while climbing and selects it again when you land, and adds head bobbing while climbing and a short dip after landing. In the F8 menu you can change the vault key, set the maximum obstacle height (0.80-2.00 m, default 1.60 m) and turn the head bob on or off. The loader DLL changes the game at runtime; no game files are deployed. Steam build only, first person, single-player/offline use only.",
+  "builtin": "vault",
+  "created": "2026-12-24T22:00:00"
+}

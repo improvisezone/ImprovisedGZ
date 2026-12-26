@@ -1,0 +1,9 @@
+{
+  "name": "loot_scatter",
+  "title": "Loot Scatter (extra loot items)",
+  "version": "1.2",
+  "author": "ImprovisedGZ",
+  "description": "Built-in in-game feature: adds extra real loose world pickup items (first aid kits, consumables, lure radios, twigs, crafting resources) near the player, at nearby POIs (houses, camps, bunkers) and next to real loot containers while you explore. One item every 1.5 s, at least 2.5 m apart, placed only on flat ground with a clear box around it. No game files are deployed; the loader DLL spawns real world pickup entities at runtime. Single-player/offline use only.",
+  "builtin": "loot_scatter",
+  "created": "2026-12-24T12:00:00"
+}

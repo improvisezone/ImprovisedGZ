@@ -1,0 +1,9 @@
+{
+  "name": "wind_shockwave",
+  "title": "Wind Shockwave (Example)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature for the Shader FX bundle: sends radial wind-style shockwave rings into the foliage vertex shaders from every gunshot (player, AI and machines), from the local player's bullet aim point, and from nearby big machines. Tick this mod in the F8 menu and set the shockwave strength slider. Needs the 'Shader FX: wind shockwaves + AO/GI tuner' data mod deployed. Single-player/offline use only.",
+  "builtin": "wind_shockwave",
+  "created": "2026-12-22T17:30:00"
+}

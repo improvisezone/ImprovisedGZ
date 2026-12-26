@@ -1,0 +1,9 @@
+{
+  "name": "shader_tuner",
+  "title": "Shader Tuner (Example)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature for the Shader FX bundle: ImGui sliders in the F8 menu for SSAO strength, SSAO radius scale, GI strength, saturation, contrast and texture sharpen (read by the patched SSAO, GI and FXAA post-process pixel shaders from b13; sharpen needs FXAA on in game graphics). Tick this mod in the F8 menu, then move the sliders; values are saved to ModDev/state/shader_tuner.txt. Needs the 'Shader FX: wind shockwaves + AO/GI tuner' data mod deployed. Single-player/offline use only.",
+  "builtin": "shader_tuner",
+  "created": "2026-12-22T17:30:00"
+}

@@ -1,0 +1,9 @@
+{
+  "name": "vehicle_fpv",
+  "title": "Vehicle First-Person Camera",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in feature: while riding a bike or vehicle, the loader runs the game's normal on-foot first-person camera update instead of the third-person chase view and sends its camera matrix to the game camera manager. The view is the standard first-person camera at the rider head with mouse look. The renderer camera matrix is not changed. Tick this mod in the F8 mod menu to keep the camera in first person; untick it to use third person. No game files are deployed. Single-player/offline use only.",
+  "builtin": "vehicle_fpv",
+  "created": "2026-12-24T21:00:00"
+}

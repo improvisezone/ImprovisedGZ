@@ -1,0 +1,11 @@
+{
+  "name": "stash_per_base",
+  "title": "Disable Stash",
+  "version": "0.2.0",
+  "author": "ImprovisedGZ",
+  "description": "Loader plugin: while ON, the shared account stash (Plundra) reads as empty, so the player can only use items found in the world. The saved stash is not changed; turn OFF to use the stash again.",
+  "builtin": "stash_per_base",
+  "entry": "bin/gzmod_stash_per_base.dll",
+  "created": "2026-12-25T19:20:00",
+  "updated": "2026-12-26T00:00:00"
+}

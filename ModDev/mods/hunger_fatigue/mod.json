@@ -1,0 +1,9 @@
+{
+  "name": "hunger_fatigue",
+  "title": "Hunger & Fatigue (Survival)",
+  "version": "1.0",
+  "author": "ImprovisedGZ",
+  "description": "Built-in survival feature: adds Hunger and Fatigue meters. Hunger falls over time and faster when you move; Fatigue falls faster when you sprint and recovers only while you stand still near a safehouse or stash (about 90 s from 0 to 100). Below 40 Fatigue the view gets extra head bob and a pulsing bloom (bloom needs the shader_fx mod deployed and FXAA on). Use apples or semla in the game inventory (right-click Use) or from the hotbar to restore Hunger; use adrenaline shots and first aid kits the same way to restore Fatigue. Dropping or moving items does not restore a meter. At zero Hunger or Fatigue the player slowly loses health (never below 20-25% of max health), even with God Mode on. Hunger and Fatigue are saved in the save folder next to the game save and loaded with the player. Tick this mod in the F8 mod menu; the F8 menu only sets the drain rate, resets the meters and shows status. Meters show as two bars above the bottom-left hint; an experimental F8 checkbox can draw them as native game HUD text bars instead (off by default). Single-player/offline use only.",
+  "builtin": "hunger_fatigue",
+  "created": "2026-12-23T18:30:00"
+}
